@@ -1,33 +1,45 @@
-# Gatey — My Collection
+# Gatey: Learning Logic Gates
 
-- **Name:** Sumaiya Zannat
-- **Student ID:** c253228
-- **Topic:** Logic gates
+**Name:** Sumaiya Zannat  
+**Student ID:** c253228  
+**Topic:** Logic gates
 
-Gatey is a small React collection of seven logic gates. Browse and search the list, open a gate to read its rule and example, and try the input switches on its detail page.
+Gatey helps children learn how computers use simple switches to make decisions. Turn the input switches on or off and see how each logic gate changes its output.
 
-## Run locally
+## Meet the gates
+
+- **AND:** The output turns on when both inputs are on.
+- **OR:** The output turns on when at least one input is on.
+- **NOT:** The output does the opposite of its input.
+- **NAND:** The output turns off only when both inputs are on.
+- **NOR:** The output turns on only when both inputs are off.
+- **XOR:** The output turns on when the inputs are different.
+- **XNOR:** The output turns on when the inputs are the same.
+
+## What the website can do
+
+- Browse all seven logic gates.
+- Search gates by name or category.
+- Open a gate’s page to read its rule and a real-world example.
+- Change the inputs in the simulator and watch the output update.
+- See a friendly message when a search has no matches or a gate page is invalid.
+
+## React concepts used
+
+- **Components and props:** `ItemCard` displays a gate’s information.
+- **Lists and keys:** `.map()` creates a card for each gate, with a key for each item.
+- **`useState`:** Stores the search text and the simulator’s input values.
+- **`useMemo`:** Recalculates the filtered gate list when the search changes.
+- **`useParams`:** Reads the gate ID from the detail page’s URL.
+- **`NavLink`:** Highlights the current page in the navigation.
+- **Routing:** `Routes` and `Route` connect URLs to pages.
+- **CSS:** Styles the pages, gate drawings, and mobile layouts.
+
+## Run the project
 
 ```sh
 npm install
 npm run dev
 ```
 
-**Hardest part:** Making the search, item routes, and interactive gate output work together.
-
-## Development tools
-
-The app runs with Vite and uses ESLint for code checks.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Hardest part:** Making each gate show the correct output for its inputs.
